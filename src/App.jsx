@@ -6,7 +6,7 @@ function App() {
         <a 
           href="https://www.youtube.com/watch?v=hiiGUjEkzbM&list=PLIJrr73KDmRw-T8bdJn3XxVMbH-zlooKb" 
           target="_blank"
-          className="underline mx-1">Learn React 19 With Code</a>
+          className="underline mx-1">Learn React 19 With Code imran</a>
         <span>▶️</span>  
       </p>
     </div>
